@@ -93,11 +93,11 @@
       "tags": ["MySQL", "MSSQL", "Database"]
     },
     {
-      "name": "ML_LAB_ASSIGNMENTS",
-      "url": "https://github.com/VishnuVineeth14/ML_LAB_ASSIGNMENTS",
-      "description": "Machine learning lab assignments covering predictive models and data analysis.",
-      "language": "Python",
-      "tags": ["Python", "ML", "Data Analysis"]
+      "name": "lms-deadline-tracker",
+      "url": "https://github.com/VishnuVineeth14/lms-deadline-tracker",
+      "description": "A smart Browser extension that automates LMS assignment tracking, deadline reminders, secure auto-login, and help students stay organized and never miss a submission.",
+      "language": "JavaScript",
+      "tags": ["Extension", "JavaScript", "Automation"]
     },
     {
       "name": "Ethical_Hacking",
