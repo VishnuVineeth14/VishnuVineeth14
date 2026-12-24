@@ -98,13 +98,6 @@
       "description": "A smart Browser extension that automates LMS assignment tracking, deadline reminders, secure auto-login, and help students stay organized and never miss a submission.",
       "language": "JavaScript",
       "tags": ["Extension", "JavaScript", "Automation"]
-    },
-    {
-      "name": "Ethical_Hacking",
-      "url": "https://github.com/VishnuVineeth14/Ethical_Hacking",
-      "description": "Ethical hacking, penetration testing, and network security exploration.",
-      "language": "Python",
-      "tags": ["Security", "Pentesting", "Networking"]
     }
   ],
   "links": [
