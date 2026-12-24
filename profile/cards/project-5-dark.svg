@@ -34,7 +34,7 @@
     <g class="proj-in" style="animation-delay:0.56s">
       <rect class="pm" style="animation-delay:0.56s" x="30" y="30" width="6" height="6" rx="1.5" fill="#FF5A5E"/><rect class="pm" style="animation-delay:0.64s" x="38" y="30" width="6" height="6" rx="1.5" fill="#E1141A"/><rect class="pm" style="animation-delay:0.72s" x="30" y="38" width="6" height="6" rx="1.5" fill="#E1141A"/><rect class="pm" style="animation-delay:0.80s" x="38" y="38" width="6" height="6" rx="1.5" fill="#9A1218"/>
       <text class="mono" x="54" y="43" font-size="16" font-weight="700" fill="#FBF3EC">lms-deadline-tracker</text>
-      
+      <text class="mono" x="574" y="44" text-anchor="end" font-size="12" fill="#A98F8B">★ 1</text>
       <text class="mono" x="600" y="44" text-anchor="end" font-size="16" fill="#E1141A">↗</text>
       <text class="mono" x="30" y="84" font-size="13" fill="#A98F8B">A smart Browser extension that automates LMS assignment</text>
     <text class="mono" x="30" y="105" font-size="13" fill="#A98F8B">tracking, deadline reminders, secure auto-login, and help</text>
