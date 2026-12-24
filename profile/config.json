@@ -1,0 +1,152 @@
+{
+  "username": "VishnuVineeth14",
+  "fullName": "Chitraju Vishnu Vineeth",
+  "headerName": "VISHNU VINEETH",
+  "role": "Full Stack Developer | Software Engineer | Tech Enthusiast",
+  "location": "Chennai, India",
+  "about": [
+    {
+      "message": "building full-stack web & mobile applications end-to-end",
+      "date": "current"
+    },
+    {
+      "message": "crafting cross-platform apps with Flutter, Dart & Firebase",
+      "date": "mobile"
+    },
+    {
+      "message": "implementing ML predictive models & data pipelines in Python",
+      "date": "ml"
+    },
+    {
+      "message": "exploring ethical hacking, pentesting & network security",
+      "date": "security"
+    },
+    {
+      "message": "open to collaborating on engineering & open-source projects",
+      "date": "collab"
+    },
+    {
+      "message": "init: Computer Science & Engineering @ SSN College of Engineering",
+      "date": "SSN CE"
+    }
+  ],
+  "stack": [
+    { "name": "Java", "icon": "java" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Dart", "icon": "dart" },
+    { "name": "Kotlin", "icon": "kotlin" },
+    { "name": "C", "icon": "c" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "Spring Boot", "icon": "springboot" },
+    { "name": "Vue.js", "icon": "vuedotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express.js", "icon": "express" },
+    { "name": "Flutter", "icon": "flutter" },
+    { "name": "Flask", "icon": "flask" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "MSSQL", "icon": "microsoftsqlserver" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "Neo4j", "icon": "neo4j" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "GitLab", "icon": "gitlab" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "VS Code", "icon": "visualstudiocode" },
+    { "name": "Postman", "icon": "postman" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "Photoshop", "icon": "adobephotoshop" }
+  ],
+  "projects": [
+    {
+      "name": "ShopEase-ECommerce-Platform",
+      "url": "https://github.com/VishnuVineeth14/ShopEase-ECommerce-Platform",
+      "description": "Full-stack e-commerce platform built with Spring Boot, Vue.js, and MongoDB.",
+      "language": "Java",
+      "tags": ["Spring Boot", "Vue.js", "MongoDB"]
+    },
+    {
+      "name": "SkyBookingSystem",
+      "url": "https://github.com/VishnuVineeth14/SkyBookingSystem",
+      "description": "Booking system backend and web application powered by Node.js and Express.js.",
+      "language": "JavaScript",
+      "tags": ["Node.js", "Express.js", "Web App"]
+    },
+    {
+      "name": "Mess-Management-Platform",
+      "url": "https://github.com/VishnuVineeth14/Mess-Management-Platform",
+      "description": "Cross-platform mess management app built with Flutter and Firebase.",
+      "language": "Dart",
+      "tags": ["Flutter", "Firebase", "Mobile"]
+    },
+    {
+      "name": "Banking-Management-System",
+      "url": "https://github.com/VishnuVineeth14/Banking-Management-System",
+      "description": "Database-driven banking management system using MySQL and MSSQL.",
+      "language": "SQL",
+      "tags": ["MySQL", "MSSQL", "Database"]
+    },
+    {
+      "name": "ML_LAB_ASSIGNMENTS",
+      "url": "https://github.com/VishnuVineeth14/ML_LAB_ASSIGNMENTS",
+      "description": "Machine learning lab assignments covering predictive models and data analysis.",
+      "language": "Python",
+      "tags": ["Python", "ML", "Data Analysis"]
+    },
+    {
+      "name": "Ethical_Hacking",
+      "url": "https://github.com/VishnuVineeth14/Ethical_Hacking",
+      "description": "Ethical hacking, penetration testing, and network security exploration.",
+      "language": "Python",
+      "tags": ["Security", "Pentesting", "Networking"]
+    }
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "handle": "chitraju-vishnu-vineeth",
+      "url": "https://linkedin.com/in/chitraju-vishnu-vineeth",
+      "icon": "linkedin"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@VishnuVineeth14",
+      "url": "https://github.com/VishnuVineeth14",
+      "icon": "github"
+    },
+    {
+      "label": "Email",
+      "handle": "vishnuvineeth2470039@ssn.edu.in",
+      "url": "mailto:vishnuvineeth2470039@ssn.edu.in",
+      "icon": "gmail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "tile": "#F5E9E0",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "accent": "#E1141A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "languages": ["#E1141A", "#9A0B10", "#F08A80", "#C95B55", "#F7C6BF", "#BFA6A0"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "tile": "#1C0F11",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "accent": "#E1141A",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "languages": ["#E1141A", "#FF5A5E", "#9A1218", "#C84B50", "#5A0D12", "#6E5254"]
+    }
+  }
+}
