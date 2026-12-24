@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/header-light.svg"><img alt="Chitraju Vishnu Vineeth — Full Stack Developer | Software Engineer | Tech Enthusiast" src="./profile/cards/header-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/header-light.svg"><img alt="Chitraju Vishnu Vineeth — Full Stack Developer | Tech Enthusiast" src="./profile/cards/header-dark.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg"><img alt="About Chitraju Vishnu Vineeth as a git log" src="./profile/cards/about-dark.svg" width="100%"></picture>
 
