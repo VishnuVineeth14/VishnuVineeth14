@@ -173,6 +173,9 @@ while (hasNextPage) {
 }
 
 const langTotals = new Map();
+const excludedLanguages = new Set(
+  (config.excludeLanguages || []).map((name) => name.toLowerCase())
+);
 let totalStars = 0;
 const repoMeta = {};
 
@@ -187,7 +190,7 @@ for (const repo of allRepos) {
   };
   for (const edge of repo.languages?.edges || []) {
     const langName = edge.node?.name;
-    if (!langName) continue;
+    if (!langName || excludedLanguages.has(langName.toLowerCase())) continue;
     const prev = langTotals.get(langName) || {
       name: langName,
       size: 0,

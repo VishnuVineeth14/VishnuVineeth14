@@ -324,8 +324,15 @@ function formatNumber(n) {
 }
 
 function allocateHundredSquares(languages) {
-  const top = languages.slice(0, 5);
-  const restPct = languages
+  const excluded = new Set(
+    (config.excludeLanguages || []).map((name) => name.toLowerCase())
+  );
+  const filtered = languages.filter(
+    (l) => !excluded.has(String(l.name || "").toLowerCase())
+  );
+  const source = filtered.length > 0 ? filtered : languages;
+  const top = source.slice(0, 5);
+  const restPct = source
     .slice(5)
     .reduce((sum, l) => sum + (l.percent || 0), 0);
   const items = top.map((l) => ({

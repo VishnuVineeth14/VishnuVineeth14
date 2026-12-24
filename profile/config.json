@@ -4,6 +4,7 @@
   "headerName": "VISHNU VINEETH",
   "role": "Full Stack Developer | Tech Enthusiast",
   "location": "Chennai, India",
+  "excludeLanguages": ["Jupyter Notebook", "TeX"],
   "about": [
     {
       "message": "building full-stack web & mobile applications end-to-end",
