@@ -419,7 +419,8 @@
     <rect class="st-day" style="animation-delay:3.98s;--base:#E1141A;" x="801" y="152" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FFE0E1" stroke-width="1"/>
     <rect class="st-day" style="animation-delay:3.99s;--base:#5A0D12;" x="801" y="167" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FFE0E1" stroke-width="1"/>
     <rect class="cal-day" style="animation-delay:1.37s" x="801" y="182" width="12" height="12" rx="2.5" fill="#24100F"/>
-    <rect class="cal-day" style="animation-delay:1.30s" x="816" y="92" width="12" height="12" rx="2.5" fill="#24100F"/>
+    <rect class="cal-day" style="animation-delay:1.30s" x="816" y="92" width="12" height="12" rx="2.5" fill="#5A0D12"/>
+    <rect class="cal-day" style="animation-delay:1.31s" x="816" y="107" width="12" height="12" rx="2.5" fill="#24100F"/>
     <text class="mono" x="36" y="221" font-size="11" fill="#A98F8B">Less</text>
     <rect x="78" y="211" width="11" height="11" rx="2" fill="#24100F"/><rect x="94" y="211" width="11" height="11" rx="2" fill="#5A0D12"/><rect x="110" y="211" width="11" height="11" rx="2" fill="#9A1218"/><rect x="126" y="211" width="11" height="11" rx="2" fill="#E1141A"/><rect x="142" y="211" width="11" height="11" rx="2" fill="#FF5A5E"/>
     <text class="mono" x="164" y="221" font-size="11" fill="#A98F8B">More</text>
@@ -430,14 +431,14 @@
 
     <g class="st-metric" style="animation-delay:0.15s">
       <text class="mono" x="897" y="94" font-size="11" font-weight="700" fill="#A98F8B">TOTAL CONTRIBUTIONS</text>
-      <text class="mono" x="897" y="122" font-size="24" font-weight="700" fill="#FBF3EC">672</text>
-      <text class="mono" x="897" y="138" font-size="11" fill="#A98F8B">Dec 28, 2025 - Dec 27, 2026</text>
+      <text class="mono" x="897" y="122" font-size="24" font-weight="700" fill="#FBF3EC">673</text>
+      <text class="mono" x="897" y="138" font-size="11" fill="#A98F8B">Dec 28, 2025 - Dec 28, 2026</text>
     </g>
 
     <g class="st-metric" style="animation-delay:0.35s">
       <text class="mono" x="897" y="168" font-size="11" font-weight="700" fill="#A98F8B">CURRENT STREAK</text>
-      <text class="mono" x="897" y="194" font-size="22" font-weight="700" fill="#FBF3EC">0 <tspan font-size="13" font-weight="400" fill="#A98F8B">days</tspan></text>
-      <text class="mono" x="897" y="210" font-size="11" fill="#A98F8B">No active streak</text>
+      <text class="mono" x="897" y="194" font-size="22" font-weight="700" fill="#FBF3EC">1 <tspan font-size="13" font-weight="400" fill="#A98F8B">days</tspan></text>
+      <text class="mono" x="897" y="210" font-size="11" fill="#A98F8B">Dec 27, 2026 - Dec 27, 2026</text>
     </g>
 
     <g class="st-metric" style="animation-delay:0.55s">
